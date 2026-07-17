@@ -1,0 +1,6 @@
+Automatización con n8n:
+
+- Evento que activa la automatización: Cuando una causa alcanza los 50 apoyos.
+- Mensaje que se envía: "¡Felicidades! La causa [título de la causa] ya cuenta con 50 apoyos, se generó el documento oficial."
+- Información que NO se debe enviar por seguridad: Documentos de identidad, números de teléfono, direcciones, correos privados o cualquier dato personal sensible.
+-

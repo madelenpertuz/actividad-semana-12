@@ -1,0 +1,8 @@
+Flujo del sistema "Petición en 3 Clics":
+1. Una persona de la comunidad ingresa al sistema y escribe la causa que quiere apoyar.
+2. La causa se guarda de forma segura en la base de datos.
+3. Otras personas pueden ver la causa y dar su apoyo con un solo clic.
+4. Cuando se alcanza un número mínimo de apoyos, el sistema junta toda la información.
+5. Se genera automáticamente un documento PDF formal con la petición y los apoyos recibidos.
+6. El documento queda listo para ser descargado y presentado a las autoridades correspondientes.
+7.

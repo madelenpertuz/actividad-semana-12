@@ -1,0 +1,18 @@
+Modelo de datos simple:
+
+1. Entidad: Causa
+→ Sirve para guardar toda la información de la petición que se quiere impulsar.
+Campos:
+- id: número único para identificar cada causa
+- titulo: nombre corto de la causa
+- descripcion: explicación detallada de lo que se pide
+- fecha: día en que se creó la causa
+
+2. Entidad: Apoyo
+→ Sirve para registrar quién apoya cada causa sin guardar datos innecesarios.
+Campos:
+- id: número único de cada apoyo
+- causa_id: enlace a la causa que se está apoyando
+- nombre: nombre de la persona que apoya
+- fecha: día en que se dio el apoyo
+-
